@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# YOLO training outputs
+runs/
+
+# Dataset cache
+*.cache
+
+# Large model weights (optional if repo must stay small)
+*.pt
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Roboflow dataset temp files
+README.dataset.txt
+README.roboflow.txt
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+.env/
